@@ -17,11 +17,9 @@
        desc:"Docentes compartieron cómo trabajan la conciencia fonológica con ATAL en los primeros grados, usando el componedor de palabras y el megalibro con el acompañamiento de las familias. También presentamos las cartas pedagógicas, un recurso digital con pautas, retos y recomendaciones semanales para educadores y familias."},
       {fecha:"2026-11-05", titulo:"EGRA: medir habilidades para orientar la enseñanza", con:"Especialistas en evaluación, Banco Mundial", video:"RvJ_MbI08YY",
        desc:"Exploramos cómo la aplicación de EGRA permite medir las habilidades de lectura inicial para tomar decisiones pedagógicas y orientar la enseñanza, en un encuentro para docentes, directivos, familias y la comunidad educativa."},
-      {fecha:"2026-11-12", titulo:"Un momento para leer juntos sí cabe en la vida familiar", con:"Primera Dama de Antioquia, docente y familia invitada", video:""},
-      {fecha:"2026-11-19", titulo:"Kalulu: enseñanza fonética y remediación", con:"Especialista Kalulu y docente de segundo grado", video:""},
-      {fecha:"2026-11-25", titulo:"El facilitador: acompañar para transformar la práctica", con:"Facilitadoras de CTA y Corpoeducación", video:""},
-      {fecha:"2026-12-03", titulo:"Preguntas difíciles sobre alfabetización inicial en Antioquia", con:"Panel de especialistas del Banco Mundial", video:""},
-      {fecha:"2026-12-10", titulo:"Lo aprendido y lo que sigue", con:"Secretaría de Educación de Antioquia y Banco Mundial", video:""}
+      {fecha:"2026-11-12", titulo:"Un momento para leer juntos sí cabe en la vida familiar", con:"Especialista en lectura, escritura y oralidad", video:"KrwsxtF06c4", 
+        desc: "Conversamos con la Fundación Ratón de Biblioteca sobre cómo la lectura compartida, la oralidad y el juego ayudan a familias y docentes a acompañar la alfabetización inicial, en un encuentro para toda la comunidad educativa."
+      }
     ];
 
     var track=document.getElementById('wbTrack'), dotsBox=document.getElementById('wbDots');
