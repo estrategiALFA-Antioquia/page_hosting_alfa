@@ -129,8 +129,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !lb.hidden) cerrar(); });
 
     /* En computador, la lista mide lo mismo que el episodio destacado */
-    var feat = pod.querySelector('.dc-pod-feat'), lista = pod.querySelector('.dc-pod-list');
-    function ajustarAlto() { lista.style.maxHeight = (window.innerWidth > 900) ? (feat.offsetHeight - 30) + 'px' : ''; }
+    var feat = pod.querySelector('.dc-pod-feat'), listaPod = pod.querySelector('.dc-pod-list');
+    function ajustarAlto() { listaPod.style.maxHeight = (window.innerWidth > 900) ? (feat.offsetHeight - 30) + 'px' : ''; }
     window.addEventListener('resize', ajustarAlto);
     window.addEventListener('load', ajustarAlto);
 
