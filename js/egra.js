@@ -480,7 +480,8 @@
         calcularCobertura();
         poblarFiltros();
         filtrarTabla();
-        contar($('statSedes'), sedesMapa.length);
+        /*contar($('statSedes'), sedesMapa.length);*/
+        contar($('statSedes'), todasLasSedes.length);
         contar($('statInformesBase'), todasLasSedes.filter(function (s) { return tieneLink(s.link_linea_base); }).length);
         contar($('statInformesFinal'), todasLasSedes.filter(function (s) { return tieneLink(s.link_linea_final); }).length);
       },
